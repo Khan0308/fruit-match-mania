@@ -1,0 +1,6 @@
+{
+  "name": "Fruit Match Mania",
+  "description": "A vibrant offline-first Match-3 fruit puzzle game across 6 worlds and 300 progressive levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
